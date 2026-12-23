@@ -16,7 +16,7 @@
 | # | Poliklinik Problemi | LabRadar Yaklaşımı | Demo Vakası |
 | :--- | :--- | :--- | :--- |
 | **1** | **İlaç–Böbrek Çakışması & Hızlı Progresyon** | Aktif Metformin ve NSAID kullanımını güncel `eGFR` eşikleri ve 365 günlük yüzde kayıp trendiyle çapraz kontrol eder (`KDIGO 2024`). | `case-1-renal-drug` (`R01 + R03 + R05`) |
-| **2** | **Normal Aralıkta Gizlenen Sessiz Trend Düşüşü** | Tek nokta referans aralığında "normal" görünen son `Hemoglobin 12.4 g/dL` değerinin arkasındaki 180 günlük `14.8 → 12.4` (`-2.4 g/dL`) düşüşünü yakalar. | `case-2-silent-trend` (`R04`) |
+| **2** | **Normal Aralıkta Gizlenen Sessiz Trend Düşüşü** | Tek nokta erkek referans aralığında (13.5–17.5 g/dL) "normal" görünen son `Hemoglobin 13.8 g/dL` değerinin arkasındaki 180 günlük `16.2 → 13.8` (`-2.4 g/dL`) düşüşünü yakalar. | `case-2-silent-trend` (`R04`) |
 | **3** | **Kirli Veri, SI Birim Uyuşmazlığı & Ondalık Hatası** | `umol/L`, `mmol/L`, `mmol/mol`, `g/L`, `mEq/L` birimlerini standartlaştırır; `Potasyum = 45 mmol/L` gibi yazım hatalarını silmeden `QUARANTINED` olarak izole ederek sahte `R06` alarmını engeller. | `case-3-dirty-units` (`3 dönüşüm + 1 karantina + R02`) |
 | **4** | **Alarm Yorgunluğu (Alert Fatigue)** | Diyabet ilacı yokken tek seferlik `101–115 mg/dL` glukoz veya izole `41–55 U/L` ALT sapması için gereksiz uyarı üretmez; `SUPPRESSED` olarak Audit Log'a yazar. | `case-4-alert-fatigue` (`0 alarm + R07 SUPPRESSED`) |
 

@@ -45,7 +45,7 @@ describe('Faz 2 — 4 Sentetik Demo Vakası Doğrulaması', () => {
     expect(result.auditLog).toHaveLength(7);
   });
 
-  it('3. case-2-silent-trend: Normal görünen Hgb 12.4 g/dL (14.8->13.6->12.4) için yalnız R04 WARNING tetiklenir, CRITICAL yok', () => {
+  it('3. case-2-silent-trend: Erkek referans aralığında normal görünen Hgb 13.8 g/dL (16.2->14.9->13.8) için yalnız R04 WARNING tetiklenir, CRITICAL yok', () => {
     const demo = getDemoCaseById('case-2-silent-trend')!;
     const result = analyzePatient(demo.input);
 

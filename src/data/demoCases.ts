@@ -111,7 +111,7 @@ export const DEMO_CASES: DemoCase[] = [
     title: 'Normal Aralıkta Gizlenen Sessiz Hemoglobin Düşüşü',
     shortBadge: '1 UYARI · TREND',
     clinicalStory:
-      '54 yaşında poliklinik kontrolüne gelen hastanın güncel Hemoglobin değeri 12.4 g/dL ile laboratuvar referans aralığı içinde görünmektedir. Ancak son 180 gün içinde 14.8 → 13.6 → 12.4 g/dL (toplam 2.4 g/dL) sessiz düşüş mevcuttur.',
+      '54 yaşında poliklinik kontrolüne gelen erkek hastanın güncel Hemoglobin değeri 13.8 g/dL ile erkek laboratuvar referans aralığı (13.5–17.5 g/dL) içinde görünmektedir. Ancak son 180 gün içinde 16.2 → 14.9 → 13.8 g/dL (toplam 2.4 g/dL) sessiz düşüş mevcuttur.',
     engineeringHighlight:
       'Tek nokta referans eşiği yerine en güncel ölçüm tarihinden geriye 180 günlük kayan pencere (Date.now() olmadan) üzerinde tepe-son fark analizi yapılır.',
     expectedOutcomeSummary:
@@ -119,9 +119,9 @@ export const DEMO_CASES: DemoCase[] = [
     input: {
       patient: {
         id: 'demo-pat-02',
-        name: 'Selma Karahan (Sentetik)',
+        name: 'Selim Karahan (Sentetik)',
         birthDate: '1971-09-24',
-        gender: 'female',
+        gender: 'male',
       },
       medications: [
         {
@@ -137,7 +137,7 @@ export const DEMO_CASES: DemoCase[] = [
         {
           id: 'obs-201',
           parameter: 'Hemoglobin',
-          value: 14.8,
+          value: 16.2,
           unit: 'g/dL',
           date: '2025-02-01',
           source: 'Dış Merkez Lab',
@@ -145,7 +145,7 @@ export const DEMO_CASES: DemoCase[] = [
         {
           id: 'obs-202',
           parameter: 'Hemoglobin',
-          value: 13.6,
+          value: 14.9,
           unit: 'g/dL',
           date: '2025-04-20',
           source: 'Merkez Poliklinik LIS',
@@ -153,7 +153,7 @@ export const DEMO_CASES: DemoCase[] = [
         {
           id: 'obs-203',
           parameter: 'Hemoglobin',
-          value: 12.4,
+          value: 13.8,
           unit: 'g/dL',
           date: '2025-07-10',
           source: 'Merkez Poliklinik LIS',
@@ -293,9 +293,9 @@ export const DEMO_CASES: DemoCase[] = [
     input: {
       patient: {
         id: 'demo-pat-04',
-        name: 'Zeynep Aksoy (Sentetik)',
+        name: 'Emre Aksoy (Sentetik)',
         birthDate: '1983-06-14',
-        gender: 'female',
+        gender: 'male',
       },
       medications: [
         {

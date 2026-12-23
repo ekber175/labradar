@@ -509,7 +509,10 @@ export function ClinicianSidePanel({
           )}
 
           {/* Longitudinal Trend Chart */}
-          <TrendChart validObservations={result.validObservations} />
+          <TrendChart
+            validObservations={result.validObservations}
+            patientGender={result.patient.gender}
+          />
 
           {/* Single Calm Panel-Level Disclaimer Footnote */}
           <p className="border-t border-slate-100 pt-3 text-xs text-slate-400">

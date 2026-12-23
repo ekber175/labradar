@@ -62,7 +62,7 @@ function makePatientInput(
     patient: {
       id: `bench-${id}`,
       name: `Benchmark Vaka ${id}`,
-      gender: 'unknown',
+      gender: 'male',
     },
     observations,
     medications,
@@ -201,11 +201,11 @@ const BENCHMARK_SCENARIOS: BenchmarkScenarioSpec[] = [
   {
     id: 'BM-07',
     category: 'LONGITUDINAL_TREND',
-    name: 'R04 eşik: 180 gün içinde tam 2.0 g/dL Hgb düşüşü (14.4 → 12.4)',
+    name: 'R04 eşik: 180 gün içinde tam 2.0 g/dL Hgb düşüşü (15.8 → 13.8)',
     expectedSummary: 'R04 WARNING tetiklenmeli (son değer normal olsa bile)',
     input: makePatientInput('07', [
-      { id: 'h1', parameter: 'Hemoglobin', value: 14.4, unit: 'g/dL', date: '2025-01-15' },
-      { id: 'h2', parameter: 'Hemoglobin', value: 12.4, unit: 'g/dL', date: '2025-06-15' },
+      { id: 'h1', parameter: 'Hemoglobin', value: 15.8, unit: 'g/dL', date: '2025-01-15' },
+      { id: 'h2', parameter: 'Hemoglobin', value: 13.8, unit: 'g/dL', date: '2025-06-15' },
     ]),
     expectedActionableRules: ['R04_HGB_SILENT_DROP'],
     verify: (res) => {

@@ -17,9 +17,9 @@ function makeInput(
   return {
     patient: {
       id: 'pat-001',
-      name: 'Ayşe Yılmaz',
+      name: 'Ahmet Yılmaz',
       birthDate: '1965-04-12',
-      gender: 'female',
+      gender: 'male',
     },
     observations,
     medications,

@@ -17,6 +17,7 @@ import {
 
 interface TrendChartProps {
   validObservations: NormalizedObservation[];
+  patientGender?: 'male' | 'female' | 'other' | 'unknown';
 }
 
 interface TrendPoint {
@@ -68,7 +69,7 @@ function CustomTooltip({
   );
 }
 
-export function TrendChart({ validObservations }: TrendChartProps) {
+export function TrendChart({ validObservations, patientGender = 'male' }: TrendChartProps) {
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
@@ -155,12 +156,15 @@ export function TrendChart({ validObservations }: TrendChartProps) {
   let yMin = Math.floor(Math.max(0, minVal - (maxVal - minVal) * 0.25 - 1));
   let yMax = Math.ceil(maxVal + (maxVal - minVal) * 0.25 + 1);
 
+  const hgbRefMin = patientGender === 'female' ? 12.0 : 13.5;
+  const hgbRefMax = patientGender === 'female' ? 16.0 : 17.5;
+
   if (activeSeries.key === 'egfr') {
     yMin = Math.min(yMin, 15);
     yMax = Math.max(yMax, 60);
   } else if (activeSeries.key === 'hemoglobin') {
-    yMin = Math.min(yMin, 10);
-    yMax = Math.max(yMax, 16);
+    yMin = Math.min(yMin, hgbRefMin - 2);
+    yMax = Math.max(yMax, Math.ceil(hgbRefMax + 0.5));
   } else if (activeSeries.key === 'potassium') {
     yMin = Math.min(yMin, 2.5);
     yMax = Math.max(yMax, 6.0);
@@ -272,13 +276,13 @@ export function TrendChart({ validObservations }: TrendChartProps) {
 
               {activeSeries.key === 'hemoglobin' && (
                 <>
-                  <ReferenceArea y1={12} y2={16} fill="#ecfdf5" fillOpacity={0.5} />
+                  <ReferenceArea y1={hgbRefMin} y2={hgbRefMax} fill="#ecfdf5" fillOpacity={0.5} />
                   <ReferenceLine
-                    y={12}
+                    y={hgbRefMin}
                     stroke="#059669"
                     strokeDasharray="4 4"
                     label={{
-                      value: 'Alt Ref 12.0',
+                      value: `Alt Ref ${hgbRefMin.toFixed(1)}`,
                       position: 'insideBottomLeft',
                       fill: '#047857',
                       fontSize: 10,
