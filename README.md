@@ -4,8 +4,8 @@
 
 **LabRadar**, kirli poliklinik laboratuvar ve ilaç verilerini **HL7 FHIR R4** + **LOINC** standardına dönüştüren, fizyolojik karantina uygulayan ve **%100 deterministik TypeScript kurallarıyla** boylamasına trend analizi yapan bir Klinik Karar Destek (CDS) prototipidir. Karar motoru (`src/engine/`) içinde **sıfır LLM/AI çağrısı** bulunur.
 
-**Canlı Demo:** [Vercel URL eklenecek]  
-**Gömülü HBYS Yan Panel Önizlemesi (SMART on FHIR modu):** `/?embed=sidepanel` *(üst menüyü ve sol editörü gizleyerek yalnızca Hekim Yan Panelini tam genişlikte açar)*
+**Canlı Demo:** https://labradar-three.vercel.app  
+**Gömülü HBYS Yan Panel Önizlemesi (SMART on FHIR modu):** https://labradar-three.vercel.app/?embed=sidepanel *(üst menüyü ve sol editörü gizleyerek yalnızca Hekim Yan Panelini tam genişlikte açar)*
 
 ![LabRadar — Hekim Görünümü (Vaka 1: İlaç–Böbrek Çakışması)](./docs/screenshots/clinician-view.png)
 
