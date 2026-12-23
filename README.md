@@ -7,6 +7,8 @@
 **Canlı Demo:** [Vercel URL eklenecek]  
 **Gömülü HBYS Yan Panel Önizlemesi (SMART on FHIR modu):** `/?embed=sidepanel` *(üst menüyü ve sol editörü gizleyerek yalnızca Hekim Yan Panelini tam genişlikte açar)*
 
+![LabRadar — Hekim Görünümü (Vaka 1: İlaç–Böbrek Çakışması)](./docs/screenshots/clinician-view.png)
+
 ---
 
 ## Çözdüğü 4 Poliklinik Problemi

@@ -2,6 +2,13 @@
   "name": "labradar",
   "version": "0.1.0",
   "private": true,
+  "description": "Deterministik HL7 FHIR R4 klinik karar destek (CDS) prototipi: birim normalizasyonu, fizyolojik karantina, boylamasına trend analizi ve kanıtlı denetim izi.",
+  "author": "Hüseyin Ekber Aslan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ekber175/labradar.git"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
